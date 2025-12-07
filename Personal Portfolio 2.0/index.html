@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="description" content="Khang Thai - Web Developer - Portfolio - HTML based" />
+    <title>Khang Thai - Portfolio</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <h1>Portfolio</h1>
+            <nav> 
+                <a href="#skills" class="nav-link">
+                    <span>Skills</span>
+                    <img src="./system.png" alt="Skills Icon" width="24" height="24">
+                </a>
+                <a href="#projects" class="nav-link">
+                    <span>Projects</span>
+                    <img src="./layers.png" alt="Projects Icon" width="24" height="24">
+                </a>
+                <a href="#contact" class="nav-link">
+                    <span>Contact</span>
+                    <img src="./contact.png" alt="Contact Icon" width="24" height="24">
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="about-wrapper">
+                    <section id="about" class="about-section">
+                        <h2>Hi there,</h2>
+                        <p>Welcome to my portfolio, I am <strong>Khang Thai</strong>, a Web Developer</p>
+                    </section>
+                    <div class="card" aria-hidden="false">
+                        <div class="bg" aria-hidden="true"></div>
+                        <div class="blob" aria-hidden="true"></div>
+                        <img class="avatar" src="./personalpicture.png" alt="Khang Thai — portrait" loading="lazy" width="200" height="200">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <h2>Projects</h2>   
+                <div class="project-list">
+                    <div class="project-card">
+                        <h3>Project One</h3>
+                        <p>A web application that allows users to track their tasks and manage their time effectively.</p>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                    <div class="project-card">
+                        <h3>Project Two</h3>
+                        <p>A responsive portfolio website built with HTML, CSS, and JavaScript to showcase my work and skills.</p>
+                        <a href="#" class="project-link">View Project →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <div class="skills">
+                    <div class="separator"></div>
+                    <h2 class="skills-section-title">Languages</h2>
+                    <div class="skill-list">
+                        <div class="skill-card">
+                            <img class="skill-icon" src="./html-5.png" alt="HTML Icon" width="40" height="40">
+                            <span class="skill-name">HTML</span>
+                        </div>
+                        <div class="skill-card">
+                            <img class="skill-icon" src="./css-3.png" alt="CSS Icon" width="40" height="40">
+                            <span class="skill-name">CSS</span>
+                        </div>
+                        <div class="skill-card">
+                            <img class="skill-icon" src="./java-script.png" alt="JavaScript Icon" width="40" height="40">
+                            <span class="skill-name">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <h2>Experience</h2>
+                <div class="experience-list">
+                    <div class="experience-card">
+                        <h3>Web Developer</h3>
+                        <p>Worked on developing and maintaining the company website using HTML, CSS, and JavaScript.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <p class="footer-text">Wanna get in touch? Contact me</p>
+            <div class="contact-icons">
+                <a href="mailto:khanghuuthk@gmail.com" aria-label="Send email to Khang Thai" class="contact-link">
+                    <img src="./google.png" alt="Email Icon" width="24" height="24">
+                </a>
+                <a href="https://www.linkedin.com/in/khang-thai-b0780538a/" target="_blank" rel="noopener noreferrer" aria-label="Open Khang Thai LinkedIn (opens in new tab)" class="contact-link">
+                    <img src="./linkedin.png" alt="LinkedIn Icon" width="24" height="24">
+                </a>
+                <a href="https://github.com/khangthai-08" target="_blank" rel="noopener noreferrer" aria-label="Open Khang Thai GitHub (opens in new tab)" class="contact-link">
+                    <img src="./github.png" alt="GitHub Icon" width="24" height="24">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
